@@ -1,0 +1,59 @@
+
+/* CARDS DE PSICÓLOGO */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: #fff8e1;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.card button {
+  margin-top: 10px;
+  background-color: #ff6b00;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ACCORDION FAQ */
+.accordion .item {
+  margin-bottom: 10px;
+}
+
+.accordion-btn {
+  width: 100%;
+  padding: 10px;
+  background: #eee;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background: #f9f9f9;
+  padding: 0 10px;
+}

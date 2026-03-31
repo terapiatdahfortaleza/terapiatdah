@@ -1,0 +1,70 @@
+/* STEPS DA HOME */
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.step {
+  flex: 1 1 250px;
+  background: #fff8e1;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* SOBRE */
+.sobre .valores {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.sobre .card {
+  background: #fff8e1;
+  padding: 20px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+}
+
+/* PERFIL */
+.perfil {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #ff6b00;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .steps, .cards, .sobre .valores {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    flex-direction: column;
+  }
+
+  header nav {
+    margin: 10px 0;
+  }
+}

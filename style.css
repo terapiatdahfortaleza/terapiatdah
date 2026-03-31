@@ -1,0 +1,73 @@
+/* RESET E TIPOGRAFIA */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* LINK CTA */
+a.cta {
+  background-color: #ff6b00;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f5c842;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f5c842;
+  font-size: 0.9rem;
+}
+
+/* SEÇÕES */
+section {
+  padding: 40px 20px;
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  background: #fff3e0;
+  padding: 50px 20px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
